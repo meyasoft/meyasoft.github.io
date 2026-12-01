@@ -260,31 +260,45 @@
     <main class="container">
         <div class="page-header">
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last Updated: November 7, 2026</p>
+            <p class="last-updated">Last Updated: December 1, 2026</p>
         </div>
 
         <div class="highlight-box">
             <div class="icon">🔒</div>
             <h3>About this policy</h3>
             <p>Meyasoft Yazılım provides Colic Baby for adult parents and caregivers. Sound playback works offline.
-                The ad-supported Android version uses Google AdMob and Google's User Messaging Platform (UMP).</p>
+                The ad-supported Android and iOS versions use Google AdMob and Google's User Messaging Platform
+                (UMP). The iOS version also uses Google Analytics for Firebase.</p>
         </div>
 
         <section>
             <h2><span class="num">1</span> Information Collected</h2>
             <p>Colic Baby does not require an account or ask for a child's name, contact information, or precise
-                location. On the ad-supported Android version, Google Mobile Ads may collect and share your IP
+                location. On the ad-supported Android and iOS versions, Google Mobile Ads may collect and share your IP
                 address (which can indicate an approximate location), app and ad interactions, diagnostics, and
-                device or account identifiers, such as the Android advertising ID when available. Google uses
-                this information for advertising, analytics, and fraud prevention.</p>
+                device or account identifiers, such as the Android advertising ID when available or, on iOS, the
+                advertising identifier (IDFA) if you allow tracking. Google uses this information for
+                advertising, analytics, and fraud prevention.</p>
+            <p>On iOS, Google Analytics for Firebase collects app usage events, such as first open and session
+                activity, together with device and app information, approximate location derived from your IP
+                address, and an app instance identifier. We use it to understand how the app is used. The iOS
+                app also contacts Apple's App Store service to check for a newer version and, if you choose
+                to rate the app, to find its App Store page.</p>
         </section>
 
         <section>
             <h2><span class="num">2</span> Permissions and Storage</h2>
+            <p><strong>Android:</strong></p>
             <ul class="permission-list">
                 <li><strong>Foreground Service and Wake Lock:</strong> Allow sounds to continue playing while the screen is off.</li>
                 <li><strong>Notifications:</strong> Show playback controls.</li>
                 <li><strong>Network access and advertising identifiers:</strong> Support ads and ad privacy choices in the ad-supported Android version.</li>
+            </ul>
+            <p><strong>iOS:</strong></p>
+            <ul class="permission-list">
+                <li><strong>Background audio:</strong> Keeps sounds playing while the screen is locked and shows playback controls.</li>
+                <li><strong>Tracking (App Tracking Transparency):</strong> iOS asks before the app can access the IDFA. The sounds work whether or not you allow it, and you can change your choice in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+                <li><strong>On-device settings:</strong> The last timer duration and counters used to decide when to ask for a rating are stored on your device.</li>
             </ul>
             <p>Audio files are stored on the device. Listening does not require a network connection.</p>
         </section>
@@ -293,6 +307,8 @@
             <h2><span class="num">3</span> Advertising and Privacy Choices</h2>
             <p>Google AdMob provides banner ads. UMP displays privacy choices where applicable. In the Android app,
                 tap the logo to open About, then select <strong>Ad privacy options</strong> when it is available.
+                In the iOS app, tap the logo to open About, then select <strong>Ad Privacy Settings</strong> when
+                it is available.
                 See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information
                 from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google
                 Privacy Policy</a>.</p>
