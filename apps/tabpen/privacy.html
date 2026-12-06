@@ -220,7 +220,7 @@
     <main class="container">
         <div class="page-header">
             <h1>Privacy Policy / Gizlilik Politikası</h1>
-            <p class="last-updated">Last Updated / Son Güncelleme: 26 October 2026</p>
+            <p class="last-updated">Last Updated / Son Güncelleme: 6 December 2026 / 6 Aralık 2026</p>
         </div>
 
         <div class="highlight-box">
@@ -244,7 +244,7 @@
             <h3>2. Data Collection and Use</h3>
             <p><strong>TabPen does not send drawings, study sessions, personal data, analytics, or device information to the developer or external servers.</strong></p>
             <ul>
-                <li>Drawings, board background, tool preferences, and study timer sessions are saved locally on your device to support recovery after restart. Recovered timers are paused.</li>
+                <li>Drawings, board background, tool preferences, and study timer sessions—including Pomodoro sessions (focus/break progress)—are saved only locally on your device to support recovery after restart. Recovered timers are paused.</li>
                 <li>Drawing and timer checkpoints are stored in the application's private, non-backup storage. Android backup and device-transfer rules include only tool preferences; drawings and timer checkpoints are excluded.</li>
                 <li>You can clear drawings, reset each timer mode, or delete all local data through Android app settings. Uninstalling the app removes its private checkpoints.</li>
                 <li>The App does not require user registration or login.</li>
@@ -254,14 +254,18 @@
             <h3>3. Permissions Used</h3>
             <ul>
                 <li><strong>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to display the floating drawing canvas, toolbar, and study timer on top of other applications when explicitly started by the user.</li>
-                <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Android 13+):</strong> Optional permission for showing the active-service notification. Denying it does not block drawing.</li>
+                <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Android 13+):</strong> Optional permission for showing the active-service notification and optional Pomodoro timer phase-end alerts (focus/break finished, with a tone). Denying it does not block drawing.</li>
                 <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Used solely to keep the active drawing overlay and study timer running while the user interacts with underlying apps (such as PDF readers or browsers). You can stop the service at any time via the notification bar or the in-app exit button.</li>
             </ul>
 
             <h3>4. Children's Privacy</h3>
             <p>TabPen does not knowingly collect any personal information from anyone, including children under the age of 13.</p>
 
-            <h3>5. Contact Us</h3>
+            <h3 id="rights">5. Your Rights</h3>
+            <p>Because TabPen collects and processes no personal data on any servers, the developer holds no personal data about you. All app data remains on your device, where you can access, delete, or manage it yourself at any time—by clearing drawings in the app, going to Android Settings &gt; Apps &gt; TabPen &gt; Storage &gt; Clear data, or uninstalling the app.</p>
+            <p>You may exercise your rights under GDPR and KVKK (including access, rectification, erasure, objection, and lodging a complaint with a supervisory authority) by emailing <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>. We will respond within 30 days.</p>
+
+            <h3>6. Contact Us</h3>
             <p>If you have any questions about this Privacy Policy, please contact us:</p>
             <p>Email: <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a></p>
         </article>
@@ -276,7 +280,7 @@
             <h3>2. Veri Toplama ve Kullanım</h3>
             <p><strong>TabPen çizimleri, çalışma oturumlarını, kişisel verileri, kullanım istatistiklerini veya cihaz bilgilerini geliştiriciye ya da harici sunuculara göndermez.</strong></p>
             <ul>
-                <li>Çizimler, tahta arka planı, araç tercihleri ve zamanlayıcı oturumları, yeniden başlatmada kurtarma sağlamak için cihazınızda yerel olarak kaydedilir. Kurtarılan zamanlayıcılar duraklatılmış durumdadır.</li>
+                <li>Çizimler, tahta arka planı, araç tercihleri ve Pomodoro oturumları (odak/mola ilerlemesi) dahil zamanlayıcı oturumları, yeniden başlatmada kurtarma sağlamak için yalnızca cihazınızda yerel olarak kaydedilir. Kurtarılan zamanlayıcılar duraklatılmış durumdadır.</li>
                 <li>Çizim ve zamanlayıcı kayıtları uygulamanın özel, yedeklenmeyen alanında tutulur. Android yedekleme ve cihaz aktarımı kuralları yalnızca araç tercihlerini kapsar; çizimler ve zamanlayıcı kayıtları hariçtir.</li>
                 <li>Çizimleri temizleyebilir, her zamanlayıcı modunu sıfırlayabilir veya Android uygulama ayarlarından tüm yerel verileri silebilirsiniz. Uygulamanın kaldırılması özel kayıtları siler.</li>
                 <li>Uygulama herhangi bir üyelik veya oturum açma işlemi gerektirmez.</li>
@@ -286,14 +290,18 @@
             <h3>3. Kullanılan İzinler</h3>
             <ul>
                 <li><strong>Diğer uygulamaların üzerinde görüntüleme (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Yalnızca kullanıcı başlattığında çizim katmanını, araç çubuğunu ve zamanlayıcıyı ekran üzerinde göstermek için kullanılır.</li>
-                <li><strong>Bildirimler (<code>POST_NOTIFICATIONS</code>, Android 13+):</strong> Çalışan servis bildirimini göstermek için isteğe bağlıdır. Reddedilmesi çizim kullanımını engellemez.</li>
+                <li><strong>Bildirimler (<code>POST_NOTIFICATIONS</code>, Android 13+):</strong> Çalışan servis bildirimini göstermek için isteğe bağlıdır; Pomodoro sayacında odak/mola bitiş uyarıları (sesli) için de kullanılır. Reddedilmesi çizim kullanımını engellemez.</li>
                 <li><strong>Ön Plan Servisi (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Siz PDF okuyucu veya tarayıcı gibi diğer uygulamaları kullanırken çizim ekranının ve kronometrenin kapanmadan çalışmaya devam etmesi için kullanılır. Bildirim çubuğundan veya uygulama içi kapatma düğmesinden istediğiniz an durdurabilirsiniz.</li>
             </ul>
 
             <h3>4. Çocukların Gizliliği</h3>
             <p>TabPen, 13 yaşın altındaki çocuklar da dahil olmak üzere hiç kimseden hiçbir kişisel veri toplamaz.</p>
 
-            <h3>5. İletişim</h3>
+            <h3 id="haklar">5. Haklarınız</h3>
+            <p>TabPen sunucular üzerinde hiçbir kişisel veri toplamadığı ve işlemediği için geliştirici sizinle ilgili herhangi bir veri tutmamaktadır. Tüm uygulama verileri yalnızca cihazınızda saklanır; bu verilere istediğiniz zaman kendiniz erişebilir, bunları silebilir veya yönetebilirsiniz (uygulama içinden çizimleri temizleyerek, Android Ayarlar &gt; Uygulamalar &gt; TabPen &gt; Depolama &gt; Verileri temizle yolunu izleyerek ya da uygulamayı kaldırarak).</p>
+            <p>KVKK ve GDPR kapsamındaki haklarınızı (erişim, düzeltme, silme, itiraz ve yetkili denetim makamına şikâyet dahil) <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a> adresine e-posta göndererek kullanabilirsiniz; taleplerinize 30 gün içinde yanıt verilir.</p>
+
+            <h3>6. İletişim</h3>
             <p>Gizlilik politikamızla ilgili tüm sorularınız için bizimle iletişime geçebilirsiniz:</p>
             <p>E-posta: <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a></p>
         </article>
