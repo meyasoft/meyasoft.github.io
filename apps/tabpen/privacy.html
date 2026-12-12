@@ -179,6 +179,10 @@
             margin-bottom: 8px;
         }
 
+        .policy-section code {
+            overflow-wrap: anywhere;
+        }
+
         .policy-section a {
             color: var(--primary);
             text-decoration: none;
@@ -220,7 +224,7 @@
     <main class="container">
         <div class="page-header">
             <h1>Privacy Policy / Gizlilik Politikası</h1>
-            <p class="last-updated">Last Updated / Son Güncelleme: 6 December 2026 / 6 Aralık 2026</p>
+            <p class="last-updated">Last Updated / Son Güncelleme: 12 December 2026 / 12 Aralık 2026</p>
         </div>
 
         <div class="highlight-box">
@@ -248,7 +252,10 @@
                 <li>Drawing and timer checkpoints are stored in the application's private, non-backup storage. Android backup and device-transfer rules include only tool preferences; drawings and timer checkpoints are excluded.</li>
                 <li>You can clear drawings, reset each timer mode, or delete all local data through Android app settings. Uninstalling the app removes its private checkpoints.</li>
                 <li>The App does not require user registration or login.</li>
-                <li>The App does not connect to any external servers or third-party analytics/advertising SDKs.</li>
+                <li>The App contains no analytics or advertising SDKs and does not contact any server of the developer.</li>
+                <li>Two optional features are provided by Google Play on your device: downloading extra focus sound packs, which starts only when you tap Download, and the in-app rating card. What you send through Google Play, such as a rating or review, is handled by Google under its own privacy policy.</li>
+                <li>If you installed the App from HUAWEI AppGallery, the sound packs are already included in the App, and the rating card and your rating or review are handled by AppGallery under Huawei's privacy policy instead.</li>
+                <li>The App does not store whether or how you rated it.</li>
             </ul>
 
             <h3>3. Permissions Used</h3>
@@ -256,6 +263,7 @@
                 <li><strong>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to display the floating drawing canvas, toolbar, and study timer on top of other applications when explicitly started by the user.</li>
                 <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Android 13+):</strong> Optional permission for showing the active-service notification and optional Pomodoro timer phase-end alerts (focus/break finished, with a tone). Denying it does not block drawing.</li>
                 <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Used solely to keep the active drawing overlay and study timer running while the user interacts with underlying apps (such as PDF readers or browsers). You can stop the service at any time via the notification bar or the in-app exit button.</li>
+                <li><strong>Sound pack downloads (<code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>ACCESS_NETWORK_STATE</code>, <code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Added by the Google Play library that downloads the optional sound packs. They let a download you started check the connection and finish. The App has no internet permission of its own.</li>
             </ul>
 
             <h3>4. Children's Privacy</h3>
@@ -284,7 +292,10 @@
                 <li>Çizim ve zamanlayıcı kayıtları uygulamanın özel, yedeklenmeyen alanında tutulur. Android yedekleme ve cihaz aktarımı kuralları yalnızca araç tercihlerini kapsar; çizimler ve zamanlayıcı kayıtları hariçtir.</li>
                 <li>Çizimleri temizleyebilir, her zamanlayıcı modunu sıfırlayabilir veya Android uygulama ayarlarından tüm yerel verileri silebilirsiniz. Uygulamanın kaldırılması özel kayıtları siler.</li>
                 <li>Uygulama herhangi bir üyelik veya oturum açma işlemi gerektirmez.</li>
-                <li>Uygulamada reklam veya üçüncü taraf veri takip (analytics) yazılımları bulunmamaktadır.</li>
+                <li>Uygulamada reklam veya üçüncü taraf veri takip (analytics) yazılımları bulunmamaktadır ve uygulama geliştiriciye ait hiçbir sunucuya bağlanmaz.</li>
+                <li>İsteğe bağlı iki özellik cihazınızdaki Google Play tarafından sağlanır: yalnızca İndir'e dokunduğunuzda başlayan ek odak sesi paketleri ve uygulama içi puanlama kartı. Google Play üzerinden gönderdikleriniz (örneğin puan veya yorum) Google'ın kendi gizlilik politikasına göre işlenir.</li>
+                <li>Uygulamayı HUAWEI AppGallery'den yüklediyseniz ses paketleri uygulamanın içinde hazır gelir; puanlama kartı ile puan ve yorumunuz AppGallery tarafından, Huawei'nin gizlilik politikasına göre işlenir.</li>
+                <li>Uygulama, puan verip vermediğinizi veya kaç puan verdiğinizi kaydetmez.</li>
             </ul>
 
             <h3>3. Kullanılan İzinler</h3>
@@ -292,6 +303,7 @@
                 <li><strong>Diğer uygulamaların üzerinde görüntüleme (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Yalnızca kullanıcı başlattığında çizim katmanını, araç çubuğunu ve zamanlayıcıyı ekran üzerinde göstermek için kullanılır.</li>
                 <li><strong>Bildirimler (<code>POST_NOTIFICATIONS</code>, Android 13+):</strong> Çalışan servis bildirimini göstermek için isteğe bağlıdır; Pomodoro sayacında odak/mola bitiş uyarıları (sesli) için de kullanılır. Reddedilmesi çizim kullanımını engellemez.</li>
                 <li><strong>Ön Plan Servisi (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Siz PDF okuyucu veya tarayıcı gibi diğer uygulamaları kullanırken çizim ekranının ve kronometrenin kapanmadan çalışmaya devam etmesi için kullanılır. Bildirim çubuğundan veya uygulama içi kapatma düğmesinden istediğiniz an durdurabilirsiniz.</li>
+                <li><strong>Ses paketi indirme (<code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>ACCESS_NETWORK_STATE</code>, <code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> İsteğe bağlı ses paketlerini indiren Google Play kütüphanesi tarafından eklenir. Başlattığınız indirmenin bağlantıyı denetleyip tamamlanmasını sağlar. Uygulamanın kendisinde internet izni yoktur.</li>
             </ul>
 
             <h3>4. Çocukların Gizliliği</h3>
