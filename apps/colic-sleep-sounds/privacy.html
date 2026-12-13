@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Colic: Sleep Sounds | Meyasoft</title>
+    <meta name="description" content="Privacy policy for the Colic: Sleep Sounds iPhone and iPad app.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0ea5e9;
+            --bg-dark: #0f172a;
+            --bg-card: rgba(255, 255, 255, 0.03);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+
+        .bg-gradient {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 0%, rgba(14, 165, 233, 0.15) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        header {
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .back-link {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .back-link:hover {
+            color: var(--text-primary);
+        }
+
+        .logo {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .page-header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .last-updated {
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        .highlight-box {
+            background: rgba(14, 165, 233, 0.1);
+            border: 1px solid rgba(14, 165, 233, 0.2);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .highlight-box .icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .highlight-box h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: var(--primary);
+        }
+
+        .highlight-box p {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        section {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 24px;
+        }
+
+        section h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        section h2 .num {
+            width: 28px;
+            height: 28px;
+            background: var(--primary);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        section p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        section p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            list-style: none;
+            margin-top: 16px;
+        }
+
+        ul li {
+            color: var(--text-secondary);
+            padding: 10px 0;
+            padding-left: 28px;
+            position: relative;
+            border-bottom: 1px solid var(--border);
+        }
+
+        ul li:last-child {
+            border-bottom: none;
+        }
+
+        ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        ul.no-collect li::before {
+            content: "✕";
+            color: #ef4444;
+        }
+
+        .permission-list li::before {
+            content: "•";
+            color: var(--primary);
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, rgba(14, 165, 233, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);
+            border: 1px solid rgba(14, 165, 233, 0.2);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .contact-box h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .contact-box p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        .contact-box a {
+            display: inline-block;
+            padding: 12px 24px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        .contact-box a:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-secondary);
+            font-size: 13px;
+            border-top: 1px solid var(--border);
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            .page-header h1 {
+                font-size: 28px;
+            }
+
+            section {
+                padding: 24px 20px;
+            }
+        }
+    
+        section a, .answer a { color: var(--primary); }
+        section ul li::before { content: "•" !important; color: var(--primary) !important; }
+    </style>
+</head>
+
+<body>
+    <div class="bg-gradient"></div>
+
+    <header>
+        <a href="./" class="back-link">← Back to Colic: Sleep Sounds</a>
+        <div class="logo">Privacy Policy</div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>Privacy Policy / Gizlilik Politikası</h1>
+            <p class="last-updated">Last updated / Son güncelleme: 13 December 2026 / 13 Aralık 2026</p>
+        </div>
+
+        <div class="highlight-box">
+            <div class="icon">🔒</div>
+            <h3>Colic: Sleep Sounds for iPhone and iPad</h3>
+            <p>No account is required. The baby profile you enter stays on your device; the app does not send it to us.
+                The app shows ads with Google AdMob and includes Google Analytics for Firebase.</p>
+        </div>
+
+        <section>
+            <h2><span class="num">1</span> Baby profile on your device</h2>
+            <p>You can fill in an optional baby profile: name, date and time of birth, gender, height, weight and a
+                photo. It is used only to show the profile in the app. The app stores it on your device and does not
+                send it to Meyasoft, and we do not pass it to Google.</p>
+            <ul>
+                <li><strong>Camera and photos:</strong> iOS asks for access only if you choose to take or pick a
+                    profile photo. You can change this in iOS Settings.</li>
+                <li><strong>Changing it:</strong> You can edit the profile in the app at any time.</li>
+                <li><strong>Removing it:</strong> Deleting the app removes the profile from that device. A backup you
+                    made, such as an iCloud or computer backup, may still contain a copy.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="num">2</span> Advertising and analytics</h2>
+            <p>The app shows banner ads and occasional full-screen ads from Google AdMob, and includes Google
+                Analytics for Firebase to understand app usage. Depending on your region, device settings and
+                choices, Google may process your IP address (which can indicate an approximate location), device or
+                app identifiers, app activity, ad interactions and diagnostic data for advertising, measurement,
+                analytics and fraud prevention. The advertising identifier (IDFA) is available only if you allow
+                tracking.</p>
+            <p>See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from
+                apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy
+                Policy</a>.</p>
+        </section>
+
+        <section>
+            <h2><span class="num">3</span> Other connections and settings</h2>
+            <ul>
+                <li><strong>Sounds:</strong> All sounds are included in the app and play without a connection.</li>
+                <li><strong>Update check:</strong> The app contacts Apple's App Store service to see whether a newer
+                    version is available.</li>
+                <li><strong>Rating reminder:</strong> Simple usage counters that decide when to ask for a rating are
+                    kept on your device.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="num">4</span> Your privacy choices</h2>
+            <ul>
+                <li><strong>Tracking:</strong> You can refuse the iOS tracking request or change your answer later in
+                    Settings &gt; Privacy &amp; Security &gt; Tracking. The sounds work either way.</li>
+                <li><strong>Ad consent:</strong> Where required, the app shows an ad consent form. If a hand icon
+                    appears on the home screen, tap it to change that choice. If you do not see it, email us.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2><span class="num">5</span> Children's privacy</h2>
+            <p>The app is made for parents and caregivers, not for children to use. If you believe a child has sent us
+                personal information, please contact us.</p>
+        </section>
+
+        <section>
+            <h2><span class="num">6</span> Retention and requests</h2>
+            <p>Google keeps the data it processes according to its own policies; see
+                <a href="https://policies.google.com/technologies/retention">how Google retains data</a>. Deleting the
+                app does not by itself delete data Google has already processed. If you email us, we use your message
+                and address to reply and keep the correspondence as needed to handle your request.</p>
+            <p>To ask about your data or request deletion, write to <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>. Because the app has no accounts, we may
+                not be able to link data processed by Google to a particular person or device. We will post changes to
+                this policy here and update the date above.</p>
+        </section>
+
+        <section lang="tr">
+            <h2>Türkçe gizlilik açıklaması</h2>
+            <p><strong>Bebek profili cihazınızda kalır.</strong> İsterseniz bebeğinizin adını, doğum tarihini ve
+                saatini, cinsiyetini, boyunu, kilosunu ve fotoğrafını girebilirsiniz. Bu bilgiler yalnızca uygulamada
+                profili göstermek için kullanılır ve cihazınızda saklanır. Uygulama bunları Meyasoft'a göndermez;
+                Google'a da aktarmayız. Profili uygulamadan düzenleyebilirsiniz. Uygulamayı sildiğinizde profil o
+                cihazdan kaldırılır; iCloud veya bilgisayar yedeğinizde bir kopya kalabilir.</p>
+            <p><strong>Reklam ve analiz.</strong> Uygulama Google AdMob ile banner ve ara sıra tam ekran reklam
+                gösterir; uygulama kullanımını anlamak için Google Analytics for Firebase içerir. Bölgenize, cihaz
+                ayarlarınıza ve tercihlerinize bağlı olarak Google; IP adresinizi (yaklaşık konumu gösterebilir), cihaz
+                veya uygulama tanımlayıcılarını, uygulama etkinliğini, reklam etkileşimlerini ve tanılama verilerini
+                işleyebilir. Reklam tanımlayıcısına (IDFA) yalnızca takip izni verirseniz erişilebilir.</p>
+            <p><strong>Diğer bağlantılar.</strong> Sesler uygulamanın içindedir ve internetsiz çalar. Uygulama, yeni
+                sürüm olup olmadığını Apple'ın App Store hizmetinden kontrol eder. Değerlendirme isteğinin zamanını
+                belirleyen sayaçlar cihazınızda tutulur.</p>
+            <p><strong>Tercihleriniz.</strong> Takip iznini Ayarlar &gt; Gizlilik ve Güvenlik &gt; Takip bölümünden
+                değiştirebilirsiniz. Ana ekranda el simgesi görünüyorsa reklam onayınızı oradan değiştirebilirsiniz;
+                görünmüyorsa bize yazın. Kamera ve fotoğraf izinlerini iOS Ayarları'ndan yönetebilirsiniz.</p>
+            <p><strong>Saklama ve talepler.</strong> Uygulama çocukların değil, ebeveyn ve bakıcıların kullanımı
+                içindir. Google, işlediği verileri <a href="https://policies.google.com/technologies/retention?hl=tr">kendi
+                politikalarına göre saklar</a>; uygulamayı silmek bu verileri tek başına silmez. Bize yazarsanız
+                mesajınızı ve adresinizi yanıt vermek için kullanırız. Bilgi veya silme talebi için <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a> adresine
+                yazabilirsiniz. Uygulamada hesap olmadığından, Google'ın işlediği verileri belirli bir kişi veya
+                cihazla eşleştiremeyebiliriz.</p>
+        </section>
+
+        <div class="contact-box">
+            <h3>Contact / İletişim</h3>
+            <p><strong>Meyasoft Yazılım</strong></p>
+            <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Meyasoft Yazılım. All rights reserved.</p>
+        <p style="margin-top: 8px;"><a href="./">Colic: Sleep Sounds</a> · <a href="../../">Meyasoft Home</a></p>
+    </footer>
+</body>
+
+</html>
