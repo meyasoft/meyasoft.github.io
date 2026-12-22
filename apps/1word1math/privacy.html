@@ -189,7 +189,7 @@
     <main class="container">
         <div class="page-header">
             <h1>Privacy Policy / Gizlilik Politikası</h1>
-            <p class="last-updated">Last updated / Son güncelleme: 18 December 2026 / 18 Aralık 2026</p>
+            <p class="last-updated">Last updated / Son güncelleme: 22 December 2026 / 22 Aralık 2026</p>
         </div>
 
         <div class="highlight-box">
@@ -211,7 +211,8 @@
             <p>Offline modes (Daily Puzzle gameplay, Quick Duel vs AI, Classic Marathon vs AI, Free Practice) work without signing in. When you use online features, the app connects to Google Firebase:</p>
             <ul>
                 <li><strong>Firebase Anonymous Authentication:</strong> Assigns a random anonymous user ID (<code>uid</code>) so rankings and multiplayer rooms work without collecting your real name, email, phone number, contacts, or location.</li>
-                <li><strong>Today's Ranking (Cloud Firestore):</strong> When you finish a Daily Puzzle and open the ranking, your daily word/math/total score, submission timestamp, optional nickname (up to 18 characters), and optional preset character avatar ID are stored for that UTC day's board.</li>
+                <li><strong>Today's Ranking (Cloud Firestore):</strong> When you finish a Daily Puzzle and open the ranking, your daily word/math/total score, the answer that proves it, submission timestamp, optional nickname (up to 18 characters), and optional preset character avatar ID are stored for that UTC day's board. Other players see your nickname, avatar, and total score. Your nickname goes online only if you choose one yourself; otherwise a random name is shown.</li>
+                <li><strong>Nickname reports:</strong> If you report an offensive nickname, the reported nickname, both anonymous IDs, and the time are stored. A nickname reported by three players is hidden from everyone. Blocking a player is stored only on your device.</li>
                 <li><strong>Live Duel &amp; Friend Room (Firebase Realtime Database):</strong> Temporarily stores room codes, shared puzzle seeds, letter/number picks, lock signals, and round answers needed to run the real-time match between two players.</li>
             </ul>
             <p>See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a> for details on Google Firebase data handling.</p>
@@ -219,7 +220,7 @@
 
         <div class="policy-section">
             <h2>3. Online Dictionary Lookups</h2>
-            <p>When you tap a word in a round summary or your Wordbook to read its definition, only that queried word is sent over HTTPS to <strong>TDK (<code>sozluk.gov.tr</code>)</strong> for Turkish or <strong>Free Dictionary (<code>api.dictionaryapi.dev</code>)</strong> for English. No user identifiers or personal data are sent.</p>
+            <p>Most Turkish definitions ship inside the app (Turkish Wiktionary, CC BY-SA 4.0) and need no internet. For any other word you tap in a round summary or your Wordbook, only that queried word is sent over HTTPS to <strong>TDK (<code>sozluk.gov.tr</code>)</strong> for Turkish or <strong>Free Dictionary (<code>api.dictionaryapi.dev</code>)</strong> for English, directly from your device. No player ID is sent, but like any website these services see your device's IP address; their own privacy terms apply.</p>
         </div>
 
         <div class="policy-section">
@@ -231,8 +232,45 @@
             <h2>5. Data Retention &amp; Deletion</h2>
             <ul>
                 <li><strong>Local data:</strong> You can remove all local stats, Wordbook entries, nicknames, and custom avatar photos at any time by clearing app storage in your device settings or uninstalling the app.</li>
-                <li><strong>Online ranking entries:</strong> Daily leaderboard entries are anonymous and tied only to your app instance's anonymous <code>uid</code>. For data inquiries or deletion requests, contact <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>.</li>
+                <li><strong>Online ranking entries:</strong> Entries are tied only to your app instance's anonymous <code>uid</code>. You can delete your recent entries and the anonymous ID in <strong>Settings → Delete My Online Data</strong>. Ranking entries, answers, and reports become due for removal after about 9 days, and live match data after a few hours; they are cleared automatically as the app is used.</li>
+                <li><strong>Questions and requests:</strong> Contact <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>.</li>
             </ul>
+        </div>
+
+        <div class="policy-section" id="controller">
+            <h2>6. Who Is Responsible (Data Controller)</h2>
+            <p>1Word1Math is published under the name Meyasoft by <strong>Recep YAZIK</strong>, an individual developer based in Türkiye. Contact: <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>.</p>
+        </div>
+
+        <div class="policy-section" id="legal-basis">
+            <h2>7. Why We Use Your Data (Legal Basis)</h2>
+            <ul>
+                <li>Running the online features you choose (ranking, live duel, friend room, dictionary lookups) is necessary to provide the game to you: performance of a contract, <strong>GDPR Art. 6(1)(b)</strong>.</li>
+                <li>Checking scores against the day's answer, limiting how many rooms one player can open, and filtering and reporting nicknames keep the game fair and safe: our legitimate interest in fair play and player safety, <strong>GDPR Art. 6(1)(f)</strong>. You may object to this (see section 9).</li>
+                <li>We make no automated decisions that have legal or similarly significant effects on you.</li>
+            </ul>
+        </div>
+
+        <div class="policy-section" id="transfers">
+            <h2>8. Where Your Data Is Stored (International Transfers)</h2>
+            <ul>
+                <li>Online data is stored by Google (Firebase) on servers in the <strong>United States</strong>. Google processes it on our behalf under the Firebase and Google Cloud data processing terms, which include the EU <strong>Standard Contractual Clauses</strong> and the corresponding UK safeguards.</li>
+                <li>Firebase Authentication keeps the IP address used to sign in for a few weeks, for security.</li>
+            </ul>
+        </div>
+
+        <div class="policy-section" id="your-rights">
+            <h2>9. Your Rights</h2>
+            <ul>
+                <li>If you are in the EU, EEA or UK, you may ask to access, correct, delete or restrict your data, to receive it in a portable format, or object to its use.</li>
+                <li>The quickest way to delete your online data is <strong>Settings → Delete My Online Data</strong>. For anything else, email <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>. Because online data is linked only to a random anonymous ID, we may not be able to find your data from an email alone; if so, we will tell you.</li>
+                <li>You can complain to the data protection authority where you live or work, or in the UK to the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner's Office</a>.</li>
+            </ul>
+        </div>
+
+        <div class="policy-section" id="children">
+            <h2>10. Children</h2>
+            <p>1Word1Math is meant for players aged <strong>13</strong> and over. If you believe a child under 13 has used the online features, use Settings → Delete My Online Data on their device or contact us.</p>
         </div>
 
         <div class="policy-section" lang="tr">
@@ -240,16 +278,20 @@
             <p>1Word1Math hesap açmanızı veya e-posta/telefon paylaşmanızı istemez. Çevrimdışı modlar (AI düelloları, Günlük Bulmaca oynanışı, Serbest Pratik) herhangi bir sunucuya bağlanmadan çalışır.</p>
             <ul>
                 <li><strong>Cihazda Saklanan Veriler:</strong> Dil tercihiniz, ses/titreşim ayarlarınız, istatistikleriniz, günlük seriniz, Kelime Defteriniz, takma adınız ve seçtiğiniz avatar yalnızca cihazınızda tutulur. Galeriden özel bir fotoğraf seçerseniz, bu görsel yalnızca cihazınızdaki uygulama klasörüne kopyalanır ve <strong>asla sunuculara yüklenmez</strong>.</li>
-                <li><strong>Çevrimiçi Özellikler (Firebase):</strong> Günün Sıralaması, Canlı Düello veya Arkadaş Odası açıldığında Firebase Anonim Kimlik Doğrulama ile rastgele anonim bir kimlik (<code>uid</code>) oluşturulur. Günlük sıralamaya yalnızca puanınız, gönderim zamanı, isteğe bağlı takma adınız (en fazla 18 karakter) ve seçili çizgisel karakter kodunuz yazılır. Canlı maçlarda geçici oda tohumu, harf/sayı seçimleri ve tur cevapları Realtime Database üzerinden eşleştirilir.</li>
-                <li><strong>Sözlük Anlam Sorguları:</strong> Bir kelimenin anlamına dokunduğunuzda yalnızca ilgili kelime HTTPS üzerinden Türkçe için <strong>TDK (<code>sozluk.gov.tr</code>)</strong>, İngilizce için <strong>Free Dictionary (<code>api.dictionaryapi.dev</code>)</strong> servislerinden sorgulanır; kişisel veri iletilmez.</li>
+                <li><strong>Çevrimiçi Özellikler (Firebase):</strong> Günün Sıralaması, Canlı Düello veya Arkadaş Odası açıldığında Firebase Anonim Kimlik Doğrulama ile rastgele anonim bir kimlik (<code>uid</code>) oluşturulur. Günlük sıralamaya puanınız, puanınızı doğrulayan cevabınız, gönderim zamanı, isteğe bağlı takma adınız (en fazla 18 karakter) ve seçili çizgisel karakter kodunuz yazılır. Canlı maçlarda geçici oda tohumu, harf/sayı seçimleri ve tur cevapları Realtime Database üzerinden eşleştirilir. Takma adınız yalnızca kendiniz bir ad seçerseniz sıralamaya gider; seçmezseniz rastgele bir ad gösterilir. Uygunsuz bir takma adı bildirirseniz bildirilen ad, iki anonim kimlik ve bildirim zamanı kaydedilir; üç oyuncunun bildirdiği ad herkesten gizlenir.</li>
+                <li><strong>Sorumlu Kişi ve Verilerin Yeri:</strong> 1Word1Math'i Meyasoft adıyla, Türkiye'de yaşayan bireysel geliştirici <strong>Recep YAZIK</strong> yayımlar. Çevrimiçi veriler Google (Firebase) tarafından <strong>ABD</strong>'deki sunucularda saklanır; Google bu verileri bizim adımıza, AB Standart Sözleşme Maddelerini ve Birleşik Krallık güvencelerini içeren veri işleme şartlarıyla işler. Firebase Authentication, giriş için kullanılan IP adresini güvenlik amacıyla birkaç hafta tutar.</li>
+                <li><strong>Hukuki Dayanak ve Haklarınız (GDPR):</strong> Seçtiğiniz çevrimiçi özellikleri çalıştırmak oyunu size sunmak için gereklidir (md. 6(1)(b)); puan doğrulama, oda sınırı ve takma ad denetimi meşru menfaatimizdir (md. 6(1)(f)) ve buna itiraz edebilirsiniz. AB, AEA veya Birleşik Krallık'taysanız verilerinize erişmeyi, düzeltilmesini, silinmesini, kısıtlanmasını veya taşınmasını isteyebilirsiniz. Yaşadığınız yerdeki veri koruma otoritesine, Birleşik Krallık'ta Information Commissioner's Office'e şikâyette bulunabilirsiniz.</li>
+                <li><strong>Çocuklar:</strong> 1Word1Math 13 yaş ve üzeri oyuncular içindir.</li>
+                <li><strong>KVKK:</strong> Kişisel verilerin işlenmesine ilişkin ayrıntılar ve haklarınız <a href="kvkk.html">KVKK Aydınlatma Metni</a>'ndedir.</li>
+                <li><strong>Sözlük Anlam Sorguları:</strong> Türkçe anlamların çoğu uygulamanın içindedir (Vikisözlük, CC BY-SA 4.0). Orada olmayan bir kelimenin anlamına dokunduğunuzda yalnızca ilgili kelime HTTPS üzerinden Türkçe için <strong>TDK (<code>sozluk.gov.tr</code>)</strong>, İngilizce için <strong>Free Dictionary (<code>api.dictionaryapi.dev</code>)</strong> servislerine doğrudan cihazınızdan sorulur. Oyuncu kimliğiniz gönderilmez, ancak her web sitesi gibi bu servisler de cihazınızın IP adresini görür.</li>
                 <li><strong>Reklam ve Takip:</strong> Bu sürümde üçüncü taraf reklam SDK'sı veya uygulamalar arası takip (IDFA / Reklam Kimliği) yoktur.</li>
-                <li><strong>Veri Silme ve İletişim:</strong> Cihaz ayarlarından uygulama verilerini temizleyerek veya uygulamayı kaldırarak tüm yerel verilerinizi silebilirsiniz. Sorularınız ve talepleriniz için: <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>.</li>
+                <li><strong>Veri Silme ve İletişim:</strong> Cihaz ayarlarından uygulama verilerini temizleyerek veya uygulamayı kaldırarak tüm yerel verilerinizi silebilirsiniz. Çevrimiçi kayıtlarınızı <strong>Ayarlar → Çevrimiçi Verilerimi Sil</strong> ile silebilirsiniz. Sıralama kayıtları yaklaşık 9 gün, canlı maç verileri birkaç saat sonra uygulama kullanıldıkça kendiliğinden temizlenir. Sorularınız ve talepleriniz için: <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>.</li>
             </ul>
         </div>
 
         <div class="policy-section">
             <h2>Contact / İletişim</h2>
-            <p>Meyasoft Yazılım — Support &amp; Privacy Inquiries: <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a></p>
+            <p>Recep YAZIK (Meyasoft), Türkiye — Support &amp; Privacy Inquiries: <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a></p>
         </div>
     </main>
 
