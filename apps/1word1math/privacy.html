@@ -189,7 +189,7 @@
     <main class="container">
         <div class="page-header">
             <h1>Privacy Policy / Gizlilik Politikası</h1>
-            <p class="last-updated">Last updated / Son güncelleme: 22 December 2026 / 22 Aralık 2026</p>
+            <p class="last-updated">Last updated / Son güncelleme: 25 December 2026 / 25 Aralık 2026</p>
         </div>
 
         <div class="highlight-box">
@@ -202,6 +202,7 @@
             <h2>1. Data Stored Locally on Your Device</h2>
             <ul>
                 <li><strong>Preferences &amp; Stats:</strong> Language choice (TR/EN), sound effects, haptics, math chain mode, Dual-Brain statistics, daily streaks, and your saved Wordbook are stored locally on your device.</li>
+                <li><strong>Daily Reminder:</strong> If you turn on the Daily Reminder, your device itself schedules the notification from the hours you usually play; those hours never leave your device.</li>
                 <li><strong>Nickname &amp; Avatar:</strong> You can pick one of 12 built-in line-art avatars or choose a photo from your device's photo library. If you grant photo library permission to select a custom avatar, the image is copied solely into the app's local storage on your device and is <strong>never uploaded</strong> to our servers.</li>
             </ul>
         </div>
@@ -211,7 +212,7 @@
             <p>Offline modes (Daily Puzzle gameplay, Quick Duel vs AI, Classic Marathon vs AI, Free Practice) work without signing in. When you use online features, the app connects to Google Firebase:</p>
             <ul>
                 <li><strong>Firebase Anonymous Authentication:</strong> Assigns a random anonymous user ID (<code>uid</code>) so rankings and multiplayer rooms work without collecting your real name, email, phone number, contacts, or location.</li>
-                <li><strong>Today's Ranking (Cloud Firestore):</strong> When you finish a Daily Puzzle and open the ranking, your daily word/math/total score, the answer that proves it, submission timestamp, optional nickname (up to 18 characters), and optional preset character avatar ID are stored for that UTC day's board. Other players see your nickname, avatar, and total score. Your nickname goes online only if you choose one yourself; otherwise a random name is shown.</li>
+                <li><strong>Today's Ranking (Cloud Firestore):</strong> When you finish a Daily Puzzle and open the ranking, your daily word/math/total score, the answer that proves it, submission timestamp, optional nickname (up to 18 characters), and optional preset character avatar ID are stored for that UTC day's board. The Weekly League adds up those daily scores: your weekly total, the days you played, nickname, and avatar are stored for that week and visible to other players. Other players see your nickname, avatar, and total score. Your nickname goes online only if you choose one yourself; otherwise a random name is shown.</li>
                 <li><strong>Nickname reports:</strong> If you report an offensive nickname, the reported nickname, both anonymous IDs, and the time are stored. A nickname reported by three players is hidden from everyone. Blocking a player is stored only on your device.</li>
                 <li><strong>Live Duel &amp; Friend Room (Firebase Realtime Database):</strong> Temporarily stores room codes, shared puzzle seeds, letter/number picks, lock signals, and round answers needed to run the real-time match between two players.</li>
             </ul>
@@ -232,7 +233,7 @@
             <h2>5. Data Retention &amp; Deletion</h2>
             <ul>
                 <li><strong>Local data:</strong> You can remove all local stats, Wordbook entries, nicknames, and custom avatar photos at any time by clearing app storage in your device settings or uninstalling the app.</li>
-                <li><strong>Online ranking entries:</strong> Entries are tied only to your app instance's anonymous <code>uid</code>. You can delete your recent entries and the anonymous ID in <strong>Settings → Delete My Online Data</strong>. Ranking entries, answers, and reports become due for removal after about 9 days, and live match data after a few hours; they are cleared automatically as the app is used.</li>
+                <li><strong>Online ranking entries:</strong> Entries are tied only to your app instance's anonymous <code>uid</code>. You can delete your recent entries and the anonymous ID in <strong>Settings → Delete My Online Data</strong>. Ranking entries, answers, and reports become due for removal about 9 days after their last update, and live match data after a few hours; they are cleared automatically as the app is used.</li>
                 <li><strong>Questions and requests:</strong> Contact <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>.</li>
             </ul>
         </div>
@@ -278,14 +279,15 @@
             <p>1Word1Math hesap açmanızı veya e-posta/telefon paylaşmanızı istemez. Çevrimdışı modlar (AI düelloları, Günlük Bulmaca oynanışı, Serbest Pratik) herhangi bir sunucuya bağlanmadan çalışır.</p>
             <ul>
                 <li><strong>Cihazda Saklanan Veriler:</strong> Dil tercihiniz, ses/titreşim ayarlarınız, istatistikleriniz, günlük seriniz, Kelime Defteriniz, takma adınız ve seçtiğiniz avatar yalnızca cihazınızda tutulur. Galeriden özel bir fotoğraf seçerseniz, bu görsel yalnızca cihazınızdaki uygulama klasörüne kopyalanır ve <strong>asla sunuculara yüklenmez</strong>.</li>
-                <li><strong>Çevrimiçi Özellikler (Firebase):</strong> Günün Sıralaması, Canlı Düello veya Arkadaş Odası açıldığında Firebase Anonim Kimlik Doğrulama ile rastgele anonim bir kimlik (<code>uid</code>) oluşturulur. Günlük sıralamaya puanınız, puanınızı doğrulayan cevabınız, gönderim zamanı, isteğe bağlı takma adınız (en fazla 18 karakter) ve seçili çizgisel karakter kodunuz yazılır. Canlı maçlarda geçici oda tohumu, harf/sayı seçimleri ve tur cevapları Realtime Database üzerinden eşleştirilir. Takma adınız yalnızca kendiniz bir ad seçerseniz sıralamaya gider; seçmezseniz rastgele bir ad gösterilir. Uygunsuz bir takma adı bildirirseniz bildirilen ad, iki anonim kimlik ve bildirim zamanı kaydedilir; üç oyuncunun bildirdiği ad herkesten gizlenir.</li>
+                <li><strong>Günlük Hatırlatma:</strong> Günlük Hatırlatma'yı açarsanız bildirimi, genelde oynadığınız saatlere göre cihazınızın kendisi zamanlar; bu saatler cihazınızdan çıkmaz.</li>
+                <li><strong>Çevrimiçi Özellikler (Firebase):</strong> Günün Sıralaması, Canlı Düello veya Arkadaş Odası açıldığında Firebase Anonim Kimlik Doğrulama ile rastgele anonim bir kimlik (<code>uid</code>) oluşturulur. Günlük sıralamaya puanınız, puanınızı doğrulayan cevabınız, gönderim zamanı, isteğe bağlı takma adınız (en fazla 18 karakter) ve seçili çizgisel karakter kodunuz yazılır. Haftalık Lig bu günlük puanları toplar: haftalık toplamınız, oynadığınız günler, takma adınız ve karakteriniz o hafta için saklanır ve öteki oyunculara görünür. Canlı maçlarda geçici oda tohumu, harf/sayı seçimleri ve tur cevapları Realtime Database üzerinden eşleştirilir. Takma adınız yalnızca kendiniz bir ad seçerseniz sıralamaya gider; seçmezseniz rastgele bir ad gösterilir. Uygunsuz bir takma adı bildirirseniz bildirilen ad, iki anonim kimlik ve bildirim zamanı kaydedilir; üç oyuncunun bildirdiği ad herkesten gizlenir.</li>
                 <li><strong>Sorumlu Kişi ve Verilerin Yeri:</strong> 1Word1Math'i Meyasoft adıyla, Türkiye'de yaşayan bireysel geliştirici <strong>Recep YAZIK</strong> yayımlar. Çevrimiçi veriler Google (Firebase) tarafından <strong>ABD</strong>'deki sunucularda saklanır; Google bu verileri bizim adımıza, AB Standart Sözleşme Maddelerini ve Birleşik Krallık güvencelerini içeren veri işleme şartlarıyla işler. Firebase Authentication, giriş için kullanılan IP adresini güvenlik amacıyla birkaç hafta tutar.</li>
                 <li><strong>Hukuki Dayanak ve Haklarınız (GDPR):</strong> Seçtiğiniz çevrimiçi özellikleri çalıştırmak oyunu size sunmak için gereklidir (md. 6(1)(b)); puan doğrulama, oda sınırı ve takma ad denetimi meşru menfaatimizdir (md. 6(1)(f)) ve buna itiraz edebilirsiniz. AB, AEA veya Birleşik Krallık'taysanız verilerinize erişmeyi, düzeltilmesini, silinmesini, kısıtlanmasını veya taşınmasını isteyebilirsiniz. Yaşadığınız yerdeki veri koruma otoritesine, Birleşik Krallık'ta Information Commissioner's Office'e şikâyette bulunabilirsiniz.</li>
                 <li><strong>Çocuklar:</strong> 1Word1Math 13 yaş ve üzeri oyuncular içindir.</li>
                 <li><strong>KVKK:</strong> Kişisel verilerin işlenmesine ilişkin ayrıntılar ve haklarınız <a href="kvkk.html">KVKK Aydınlatma Metni</a>'ndedir.</li>
                 <li><strong>Sözlük Anlam Sorguları:</strong> Türkçe anlamların çoğu uygulamanın içindedir (Vikisözlük, CC BY-SA 4.0). Orada olmayan bir kelimenin anlamına dokunduğunuzda yalnızca ilgili kelime HTTPS üzerinden Türkçe için <strong>TDK (<code>sozluk.gov.tr</code>)</strong>, İngilizce için <strong>Free Dictionary (<code>api.dictionaryapi.dev</code>)</strong> servislerine doğrudan cihazınızdan sorulur. Oyuncu kimliğiniz gönderilmez, ancak her web sitesi gibi bu servisler de cihazınızın IP adresini görür.</li>
                 <li><strong>Reklam ve Takip:</strong> Bu sürümde üçüncü taraf reklam SDK'sı veya uygulamalar arası takip (IDFA / Reklam Kimliği) yoktur.</li>
-                <li><strong>Veri Silme ve İletişim:</strong> Cihaz ayarlarından uygulama verilerini temizleyerek veya uygulamayı kaldırarak tüm yerel verilerinizi silebilirsiniz. Çevrimiçi kayıtlarınızı <strong>Ayarlar → Çevrimiçi Verilerimi Sil</strong> ile silebilirsiniz. Sıralama kayıtları yaklaşık 9 gün, canlı maç verileri birkaç saat sonra uygulama kullanıldıkça kendiliğinden temizlenir. Sorularınız ve talepleriniz için: <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>.</li>
+                <li><strong>Veri Silme ve İletişim:</strong> Cihaz ayarlarından uygulama verilerini temizleyerek veya uygulamayı kaldırarak tüm yerel verilerinizi silebilirsiniz. Çevrimiçi kayıtlarınızı <strong>Ayarlar → Çevrimiçi Verilerimi Sil</strong> ile silebilirsiniz. Sıralama kayıtları son güncellemelerinden yaklaşık 9 gün, canlı maç verileri birkaç saat sonra uygulama kullanıldıkça kendiliğinden temizlenir. Sorularınız ve talepleriniz için: <a href="mailto:meyasoftware@gmail.com">meyasoftware@gmail.com</a>.</li>
             </ul>
         </div>
 
