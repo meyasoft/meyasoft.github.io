@@ -224,7 +224,7 @@
     <main class="container">
         <div class="page-header">
             <h1>Privacy Policy / Gizlilik Politikası / 隐私政策</h1>
-            <p class="last-updated">Last Updated / Son Güncelleme / 更新日期: 23 December 2026 / 23 Aralık 2026 / 2026年12月23日</p>
+            <p class="last-updated">Last Updated / Son Güncelleme / 更新日期: 28 December 2026 / 28 Aralık 2026 / 2026年12月28日</p>
         </div>
 
         <div class="highlight-box">
@@ -252,6 +252,7 @@
                 <li>Drawings, board background, tool preferences, and study timer sessions—including Pomodoro sessions (focus/break progress)—are saved only locally on your device to support recovery after restart. Recovered timers are paused.</li>
                 <li>Drawing and timer checkpoints are stored in the application's private, non-backup storage. Android backup and device-transfer rules include only tool preferences; drawings and timer checkpoints are excluded.</li>
                 <li>You can clear drawings, reset each timer mode, or delete all local data through Android app settings. Uninstalling the app removes its private checkpoints.</li>
+                <li><strong>Saved files:</strong> the App creates a file only when you tap Save, make a PDF or export your question times. The screen is read only when you choose "With screen", once per save, after Android asks for your permission. Images are stored in <code>Pictures/TabPen</code>, PDFs and question times in <code>Documents/TabPen</code> on your device. They stay there after the App is uninstalled until you delete them, and your photo backup app may copy them. They are shared only when you choose to share them.</li>
                 <li>The App does not require user registration or login.</li>
                 <li>The App contains no analytics or advertising SDKs and does not contact any server of the developer.</li>
                 <li>Two optional features are provided by Google Play on your device: downloading extra focus sound packs, which starts only when you tap Download, and the in-app rating card. What you send through Google Play, such as a rating or review, is handled by Google under its own privacy policy.</li>
@@ -264,6 +265,8 @@
                 <li><strong>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to display the floating drawing canvas, toolbar, and study timer on top of other applications when explicitly started by the user.</li>
                 <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, Android 13+):</strong> Optional permission for showing the active-service notification and optional Pomodoro timer phase-end alerts (focus/break finished, with a tone). Denying it does not block drawing.</li>
                 <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Used solely to keep the active drawing overlay and study timer running while the user interacts with underlying apps (such as PDF readers or browsers). You can stop the service at any time via the notification bar or the in-app exit button.</li>
+                <li><strong>Screen capture (<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>):</strong> Used only for "With screen" saves. Android shows an indicator while access is on. It ends when the screen turns off, when the App stops, or 15 minutes after the last save.</li>
+                <li><strong>Storage (<code>WRITE_EXTERNAL_STORAGE</code>, Android 8 and 9 only):</strong> Used only to write the images, PDFs and question times you save.</li>
                 <li><strong>Sound pack downloads (<code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>ACCESS_NETWORK_STATE</code>, <code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Added by the Google Play library that downloads the optional sound packs. They let a download you started check the connection and finish. The App has no internet permission of its own.</li>
             </ul>
 
@@ -293,6 +296,7 @@
                 <li>Çizimler, tahta arka planı, araç tercihleri ve Pomodoro oturumları (odak/mola ilerlemesi) dahil zamanlayıcı oturumları, yeniden başlatmada kurtarma sağlamak için yalnızca cihazınızda yerel olarak kaydedilir. Kurtarılan zamanlayıcılar duraklatılmış durumdadır.</li>
                 <li>Çizim ve zamanlayıcı kayıtları uygulamanın özel, yedeklenmeyen alanında tutulur. Android yedekleme ve cihaz aktarımı kuralları yalnızca araç tercihlerini kapsar; çizimler ve zamanlayıcı kayıtları hariçtir.</li>
                 <li>Çizimleri temizleyebilir, her zamanlayıcı modunu sıfırlayabilir veya Android uygulama ayarlarından tüm yerel verileri silebilirsiniz. Uygulamanın kaldırılması özel kayıtları siler.</li>
+                <li><strong>Kaydedilen dosyalar:</strong> Uygulama yalnızca Kaydet'e dokunduğunuzda, PDF yaptığınızda veya soru sürelerini dışa aktardığınızda dosya oluşturur. Ekran yalnızca "Ekranla birlikte" seçildiğinde, Android sizden izin aldıktan sonra, her kayıt için bir kez okunur. Resimler cihazınızda <code>Pictures/TabPen</code>, PDF'ler ve soru süreleri <code>Documents/TabPen</code> klasörüne yazılır. Uygulama kaldırılsa bile siz silene kadar orada kalırlar ve fotoğraf yedekleme uygulamanız bunları kopyalayabilir. Yalnızca siz paylaşmayı seçerseniz paylaşılırlar.</li>
                 <li>Uygulama herhangi bir üyelik veya oturum açma işlemi gerektirmez.</li>
                 <li>Uygulamada reklam veya üçüncü taraf veri takip (analytics) yazılımları bulunmamaktadır ve uygulama geliştiriciye ait hiçbir sunucuya bağlanmaz.</li>
                 <li>İsteğe bağlı iki özellik cihazınızdaki Google Play tarafından sağlanır: yalnızca İndir'e dokunduğunuzda başlayan ek odak sesi paketleri ve uygulama içi puanlama kartı. Google Play üzerinden gönderdikleriniz (örneğin puan veya yorum) Google'ın kendi gizlilik politikasına göre işlenir.</li>
@@ -305,6 +309,8 @@
                 <li><strong>Diğer uygulamaların üzerinde görüntüleme (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Yalnızca kullanıcı başlattığında çizim katmanını, araç çubuğunu ve zamanlayıcıyı ekran üzerinde göstermek için kullanılır.</li>
                 <li><strong>Bildirimler (<code>POST_NOTIFICATIONS</code>, Android 13+):</strong> Çalışan servis bildirimini göstermek için isteğe bağlıdır; Pomodoro sayacında odak/mola bitiş uyarıları (sesli) için de kullanılır. Reddedilmesi çizim kullanımını engellemez.</li>
                 <li><strong>Ön Plan Servisi (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Siz PDF okuyucu veya tarayıcı gibi diğer uygulamaları kullanırken çizim ekranının ve kronometrenin kapanmadan çalışmaya devam etmesi için kullanılır. Bildirim çubuğundan veya uygulama içi kapatma düğmesinden istediğiniz an durdurabilirsiniz.</li>
+                <li><strong>Ekran yakalama (<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>):</strong> Yalnızca "Ekranla birlikte" kayıtta kullanılır. Erişim açıkken Android bir gösterge gösterir. Ekran kapanınca, Uygulama durunca veya son kayıttan 15 dakika sonra sona erer.</li>
+                <li><strong>Depolama (<code>WRITE_EXTERNAL_STORAGE</code>, yalnızca Android 8 ve 9):</strong> Yalnızca kaydettiğiniz resimleri, PDF'leri ve soru sürelerini yazmak için kullanılır.</li>
                 <li><strong>Ses paketi indirme (<code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>ACCESS_NETWORK_STATE</code>, <code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> İsteğe bağlı ses paketlerini indiren Google Play kütüphanesi tarafından eklenir. Başlattığınız indirmenin bağlantıyı denetleyip tamamlanmasını sağlar. Uygulamanın kendisinde internet izni yoktur.</li>
             </ul>
 
@@ -334,6 +340,7 @@
                 <li>笔迹、画板背景、工具偏好以及包含番茄钟进度（专注/休息）在内的计时记录仅保存在您的设备本地，用于应用重启后恢复；恢复的计时器默认处于暂停状态。</li>
                 <li>笔迹和计时检查点存储在应用私有且不参与系统备份的本地存储空间中；Android 系统备份和设备迁移规则仅包含工具偏好，不包含笔迹和计时记录。</li>
                 <li>您可以随时在应用内清空笔迹、重置各个计时模式，或通过系统“设置 &gt; 应用 &gt; TabPen &gt; 存储 &gt; 清除数据”删除全部本地数据；卸载本应用将自动删除私有存储中的全部数据。</li>
+                <li><strong>保存的文件：</strong>仅在您点按“保存”、生成 PDF 或导出答题用时时，本应用才会创建文件。仅当您选择连同屏幕一起保存、并在 Android 征得您的许可后，才会读取屏幕，且每次保存只读取一次。图片存入设备的 <code>Pictures/TabPen</code>，PDF 和答题用时存入 <code>Documents/TabPen</code>。卸载本应用后这些文件仍会保留，直到您将其删除；您的照片备份应用可能会复制它们。仅在您选择分享时才会分享。</li>
                 <li>本应用无需注册账号或登录即可使用全部功能。</li>
                 <li>本应用不包含任何广告 SDK 或第三方统计分析 SDK，也不会连接开发者的任何服务器。</li>
                 <li>若您通过华为应用市场（HUAWEI AppGallery）安装本应用，所有专注音效包（钢琴、Lo-Fi 及古典音乐）均已内置于安装包中，无需额外下载；应用内评分卡片以及您自愿提交的评分或评论由华为应用市场依据华为隐私政策独立处理。</li>
@@ -346,6 +353,8 @@
                 <li><strong>显示在其他应用上层（<code>SYSTEM_ALERT_WINDOW</code>）：</strong>仅在您主动启动 TabPen 后，用于在 PDF 阅读器、视频或浏览器等应用上方显示悬浮画布、工具栏及学习计时器。</li>
                 <li><strong>通知权限（<code>POST_NOTIFICATIONS</code>，Android 13+）：</strong>可选权限，用于显示运行中的服务常驻通知以及番茄钟专注/休息结束提醒。拒绝此权限不影响绘图功能的使用。</li>
                 <li><strong>前台服务（<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>）：</strong>仅用于在您操作下层应用（如翻页或暂停视频）时保持绘图悬浮层和计时器正常运行。您可随时通过通知栏或应用内退出按钮停止服务。</li>
+                <li><strong>屏幕捕获（<code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>）：</strong>仅用于连同屏幕一起保存。访问开启期间 Android 会显示提示标志；屏幕关闭、本应用停止或最后一次保存 15 分钟后即结束。</li>
+                <li><strong>存储（<code>WRITE_EXTERNAL_STORAGE</code>，仅 Android 8 和 9）：</strong>仅用于写入您保存的图片、PDF 和答题用时。</li>
                 <li><strong>音效包下载相关权限（仅 Google Play 版本）：</strong>Google Play 版本的资源下载库会包含 <code>FOREGROUND_SERVICE_DATA_SYNC</code>、<code>ACCESS_NETWORK_STATE</code>、<code>WAKE_LOCK</code> 和 <code>RECEIVE_BOOT_COMPLETED</code>，仅用于完成您手动触发的音效包下载。华为应用市场版本已内置全部音效，本应用本身不申请联网权限（<code>INTERNET</code>）。</li>
             </ul>
 
