@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["XTQK4F4XK7.com.meyasoft.onewordonemath"],
+        "components": [
+          { "/": "/duello/*", "comment": "1Word1Math friend room invitation (Turkish)" },
+          { "/": "/duel/*", "comment": "1Word1Math friend room invitation (English)" }
+        ]
+      }
+    ]
+  }
+}

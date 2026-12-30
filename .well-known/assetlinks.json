@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.meyasoft.onewordonemath",
+      "sha256_cert_fingerprints": [
+        "C3:78:EA:CE:97:02:6E:BE:C5:32:49:C2:32:F1:AA:9A:22:E3:BD:61:D1:7B:62:E9:48:20:CD:B6:62:3E:7D:F5"
+      ]
+    }
+  }
+]
